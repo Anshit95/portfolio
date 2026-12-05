@@ -275,6 +275,12 @@
 </nav>
 
 <div class="preview" id="preview">
+  <div class="pv" data-k="sentinel"><div class="pv-bar"><i></i><i></i><i></i></div>
+    <div class="d">// Sentinel X — live threat feed</div>
+    <div><span class="r">● ALERT</span> <span class="d">14:02</span> brute-force detected</div>
+    <div><span class="a">● WARN</span>&nbsp; <span class="d">14:05</span> unusual outbound traffic</div>
+    <div><span class="c">● INFO</span>&nbsp; <span class="d">14:07</span> agent heartbeat OK</div>
+    <div class="g">threat contained · report ready</div></div>
   <div class="pv" data-k="irms"><div class="pv-bar"><i></i><i></i><i></i></div>
     <div class="d">// IRMS — live incident queue</div>
     <div><span class="r">● CRITICAL</span> <span class="d">#0142</span> ransomware alert</div>
@@ -329,8 +335,8 @@
     <div class="label fade">01 // About</div>
     <p class="statement" id="statement">I turn security problems — phishing, deepfakes, keyloggers, incident response — into working software instead of just theory. Cybersecurity major at GLA University, building full-stack apps with React and Node, and learning real-world cyber policing with UP Police.</p>
     <div class="stats">
-      <div class="stat fade"><b data-count="2">0</b><span>INTERNSHIPS</span></div>
-      <div class="stat fade"><b data-count="4">0</b><span>PROJECTS BUILT</span></div>
+      <div class="stat fade"><b data-count="3">0</b><span>INTERNSHIPS</span></div>
+      <div class="stat fade"><b data-count="5">0</b><span>PROJECTS BUILT</span></div>
       <div class="stat fade"><b data-count="13">0</b><span>CERTIFICATIONS</span></div>
       <div class="stat fade"><b data-count="2028">0</b><span>GRAD YEAR</span></div>
     </div>
@@ -341,6 +347,12 @@
     <div class="label fade">02 // Career log</div>
     <h2 class="h2"><span class="mask"><span>Experi<em>ence</em></span></span></h2>
     <div class="xp">
+      <!-- EDIT: change the date, and the description to match what you actually did at CyberYaan -->
+      <div class="xp-row fade">
+        <div class="xp-date">2026 — PRESENT</div>
+        <div><div class="xp-role">Ethical Hacking Intern</div><div class="xp-org">CyberYaan</div></div>
+        <p class="xp-desc">Hands-on ethical hacking internship focused on offensive security: reconnaissance, vulnerability assessment and penetration testing of web applications and networks using tools such as Nmap, Burp Suite and Metasploit, and documenting findings in clear, actionable reports.</p>
+      </div>
       <div class="xp-row fade">
         <div class="xp-date">JULY 2026</div>
         <div><div class="xp-role">Cyber Security Intern</div><div class="xp-org">Amroha Police — APCSIP-2026</div></div>
@@ -358,29 +370,37 @@
     <div class="label fade">03 // exploits.sh</div>
     <h2 class="h2"><span class="mask"><span>Selected <em>work</em></span></span></h2>
     <div class="proj-list">
-      <a class="proj fade" href="https://github.com/Anshit95" target="_blank" rel="noopener" data-pv="irms">
+      <!-- EDIT: replace href with the Sentinel X repo link, and fix description + tags to match the real project -->
+      <a class="proj fade" href="https://github.com/Anshit95" target="_blank" rel="noopener" data-pv="sentinel">
         <div class="proj-no">01</div>
-        <div class="proj-name">IRMS <span class="badge">NEW</span>
+        <div class="proj-name">Sentinel X <span class="badge">NEW</span>
+          <small>Security monitoring and threat detection platform that watches for suspicious activity, raises alerts in real time and helps analysts investigate and respond faster.</small></div>
+        <div class="proj-tags"><span>Threat Detection</span><span>Security Ops</span><span>Python</span></div>
+        <div class="proj-arrow">→</div>
+      </a>
+      <a class="proj fade" href="https://github.com/Anshit95" target="_blank" rel="noopener" data-pv="irms">
+        <div class="proj-no">02</div>
+        <div class="proj-name">IRMS
           <small>Incident Response Management System — a platform to log, triage, track and resolve security incidents through their full lifecycle, from detection to recovery.</small></div>
         <div class="proj-tags"><span>Incident Response</span><span>Security Ops</span><span>Full-Stack</span></div>
         <div class="proj-arrow">→</div>
       </a>
       <a class="proj fade" href="https://github.com/Anshit95" target="_blank" rel="noopener" data-pv="deepguard">
-        <div class="proj-no">02</div>
+        <div class="proj-no">03</div>
         <div class="proj-name">DeepGuard
           <small>AI-based deepfake &amp; AI-generated image detection. Real-time analysis pipeline, interactive dashboard, PDF export, and auth/MFA via Supabase.</small></div>
         <div class="proj-tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Vite</span></div>
         <div class="proj-arrow">→</div>
       </a>
       <a class="proj fade" href="https://github.com/Anshit95/phishing-url-detector" target="_blank" rel="noopener" data-pv="phish">
-        <div class="proj-no">03</div>
+        <div class="proj-no">04</div>
         <div class="proj-name">Phishing URL Detector
           <small>ML classifier that flags malicious URLs using domain-structure and URL-pattern features, with NLP to catch suspicious keywords and obfuscation tactics.</small></div>
         <div class="proj-tags"><span>Python</span><span>Scikit-learn</span><span>NLP</span></div>
         <div class="proj-arrow">→</div>
       </a>
       <a class="proj fade" href="https://github.com/Anshit95" target="_blank" rel="noopener" data-pv="keylog">
-        <div class="proj-no">04</div>
+        <div class="proj-no">05</div>
         <div class="proj-name">Keylogger Detector
           <small>Endpoint security utility that identifies keylogger activity by scanning active processes and monitoring file-system changes.</small></div>
         <div class="proj-tags"><span>Python</span><span>OS Monitoring</span></div>
@@ -487,7 +507,7 @@ function fillMarquee(id, words){
   $(id).innerHTML = html + html;
 }
 fillMarquee('#mq1', ['Cybersecurity','✦','Ethical Hacking','✦','Threat Detection','✦','Full-Stack','✦']);
-fillMarquee('#mq2', ['Incident Response','✦','Deepfake Detection','✦','Phishing Defense','✦','SOC Analysis','✦']);
+fillMarquee('#mq2', ['Incident Response','✦','Sentinel X','✦','Deepfake Detection','✦','Phishing Defense','✦','SOC Analysis','✦']);
 
 /* ---------- certifications ---------- */
 const certs = [
